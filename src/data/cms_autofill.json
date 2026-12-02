@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-01T16:04:02.000Z",
+  "generatedAt": "2026-12-02T06:58:00.285Z",
   "source": "CMS Provider Data Catalog (data.cms.gov) — MDS Quality Measures & Provider Info datasets, matched by CMS Certification Number (CCN)",
   "measures": {
     "pressure_ulcer": {
@@ -5174,6 +5174,7 @@
       "335308": 4.9,
       "335309": 3.7,
       "335310": 3.5,
+      "335311": 5.7,
       "335312": 3.1,
       "335313": 4.2,
       "335314": 3.5,
@@ -6719,7 +6720,7 @@
         3.4,
         3.1
       ],
-      "facilityCount": 550
+      "facilityCount": 551
     },
     "turnover": {
       "boundaries": [
